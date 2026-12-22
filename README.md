@@ -77,6 +77,7 @@ Tools that use AI to summarize YouTube video content.
 | [Tactiq](https://chrome.google.com/webstore/detail/tactiq) | Chrome | Live captions and transcripts for YouTube and meetings. |
 | [Glasp](https://glasp.co) | Chrome | YouTube transcript highlighter and note-taking. |
 | [Eightify](https://eightify.app) | Chrome | Instant AI summaries of YouTube videos. |
+| [Watch Later Cleaner for YouTube: backup & bulk remove](https://chromewebstore.google.com/detail/ekgnbklljchnfllchaaanbfkfpophehd) | Chrome | Backs up the Watch Later list to CSV, then bulk removes all, watched, unavailable or the first N videos. Free, runs locally. |
 
 ## APIs & Libraries
 
