@@ -77,6 +77,7 @@ Tools that use AI to summarize YouTube video content.
 | [Tactiq](https://chrome.google.com/webstore/detail/tactiq) | Chrome | Live captions and transcripts for YouTube and meetings. |
 | [Glasp](https://glasp.co) | Chrome | YouTube transcript highlighter and note-taking. |
 | [Eightify](https://eightify.app) | Chrome | Instant AI summaries of YouTube videos. |
+| [Playlist Exporter for YouTube: CSV, JSON, TXT](https://chromewebstore.google.com/detail/lmmnokoophoddddlkpkmjlojlnlnipja) | Chrome | Exports a whole YouTube playlist (index, title, link, video ID, channel, duration) to CSV, JSON or TXT, scrolling long playlists automatically. Free, runs locally. |
 
 ## APIs & Libraries
 
